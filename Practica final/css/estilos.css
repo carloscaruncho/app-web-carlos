@@ -69,6 +69,10 @@ nav a.activo {
     color: #ffffff;
 }
 
+.nav1 {
+    color: #12afa7;
+    text-shadow: 0 0 8px rgba(18, 175, 167, 1), 0 0 20px rgba(52, 206, 198, 0.6);
+}
 /* === CONTENIDO Y TARJETAS === */
 section,
 form {
