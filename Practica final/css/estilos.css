@@ -20,7 +20,7 @@ body {
     color: var(--color-texto);
 }
 
-
+/* === CABECERA === */
 header {
     width: 100%;
     padding: 24px 5%;
@@ -40,7 +40,7 @@ header main {
     font-weight: bold;
 }
 
-
+/* === NAVEGACIÓN === */
 nav {
     display: flex;
     flex-wrap: wrap;
@@ -69,7 +69,7 @@ nav a.activo {
     color: #ffffff;
 }
 
-
+/* === CONTENIDO Y TARJETAS === */
 section,
 form {
     max-width: 900px;
@@ -106,7 +106,7 @@ p {
     margin-top: 10px;
 }
 
-
+/* === TEXTO E IMÁGENES === */
 mark {
     padding: 2px 7px;
     border-radius: 4px;
@@ -142,7 +142,7 @@ figcaption {
     font-size: 0.9rem;
 }
 
-
+/* === LISTAS === */
 section ul {
     list-style: none;
     padding-left: 10px;
@@ -178,7 +178,7 @@ section ol li::marker {
     font-weight: bold;
 }
 
-
+/* === TABLAS === */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -299,7 +299,7 @@ input[type="reset"]:hover {
     background-color: #cbd3d8;
 }
 
-
+/* === PIE DE PÁGINA === */
 footer {
     padding: 18px 20px;
     margin-top: 30px;
