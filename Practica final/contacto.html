@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mi CV</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="Imagenes/INDEX/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Imagenes/INDEX/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Imagenes/INDEX/favicon-16x16.png">
+    <link rel="manifest" href="Imagenes/INDEX/site.webmanifest">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header id="inicio">
+        <main>
+            <span class="titulo-cabecera">Contacto</span>
+        </main>
+    </header>
+
+    <nav>
+        <a href="index.html">INDEX</a>
+        <a href="aficiones.html">AFICIONES</a>
+        
+    </nav>
+
+
+    <section class="section2">
+        <h1>Contacto profesional</h1>
+
+        <p>
+            Rellena el siguiente formulario para contactar conmigo
+            y ofrecerme unas prácticas o empleo.
+        </p>
+    </section>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <section>
+            <fieldset>
+                <legend>Datos personales</legend>
+
+                <label for="nombre">Nombre y apellidos:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono">
+
+                <label for="fecha">Fecha de disponibilidad:</label>
+                <input type="date" id="fecha" name="fecha">
+
+                <label for="cv">Adjuntar currículum:</label>
+                <input type="file" id="cv" name="cv" accept=".pdf">
+            </fieldset>
+        </section>
+
+        <section>
+            <fieldset>
+                <legend>Motivo del contacto</legend>
+
+                <label for="motivo">Motivo:</label>
+                <select id="motivo" name="motivo">
+                    <option value="">Selecciona una opción</option>
+                    <option value="practicas">Prácticas</option>
+                    <option value="empleo">Empleo</option>
+                    <option value="informacion">Información</option>
+                    <option value="entrevista">Entrevista</option>
+                    <option value="otros">Otros</option>
+                </select>
+
+                <label for="area">Área de interés:</label>
+                <input list="areas" id="area" name="area">
+
+                <datalist id="areas">
+                    <option value="Redes">
+                    <option value="Desarrollo web">
+                    <option value="Ciberseguridad">
+                    <option value="Sistemas y Soporte">
+                    <option value="Inteligencia Artificial">
+                </datalist>
+
+                <p>Medio de contacto preferido:</p>
+
+                <input type="radio" id="email" name="medio" value="email">
+                <label for="email">Correo electrónico</label>
+
+                <input type="radio" id="telefono_medio" name="medio" value="telefono">
+                <label for="telefono_medio">Teléfono</label>
+
+                <p>
+                    <input type="checkbox" id="autorizacion" name="autorizacion" required>
+                    <label for="autorizacion">Acepto que se utilicen mis datos para responder al contacto.</label>
+                </p>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="6"></textarea>
+            </fieldset>
+        </section>
+
+        <section>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </section>
+
+    </form>
+
+
+
+    <footer>
+        <p>Mi CV personal - 2.º SMR</p>
+    </footer>
+
+</body>
+
+</html>
