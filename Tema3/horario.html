@@ -4,224 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tablas</title>
+    <title>Horario</title>
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/INDEX/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/INDEX/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../assets/INDEX/favicon-16x16.png">
     <link rel="manifest" href="../assets/INDEX/site.webmanifest">
 
-    <style>
-        /* Estilos del Banner */
-        .banner-container {
-            position: relative;
-        }
-        .banner-img {
-            width: 100%; 
-            height: 100px; 
-            object-fit: cover;
-            border-radius: 10px;
-        }
-        .banner-title {
-            position: absolute; 
-            top: 22%; 
-            width: 100%; 
-            text-align: center; 
-            color: white; 
-            font-size: 50px; 
-            margin: 0;
-        }
-
-        /* Botón index */
-        .btn-index {
-            background-image: url('../assets/baner.pnj');
-            background-size: cover;
-            background-position: center;
-            border-radius: 10px;
-            color: rgb(255, 255, 255);
-            border: 2px solid #1595a6;
-            padding: 10px 20px;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        /* Contenedor responsivo para evitar desbordamientos en pantallas muy pequeñas */
-        .table-responsive {
-            width: 100%;
-            overflow-x: auto;
-        }
-
-        /* Tabla principal ancha en escritorio, adaptable en ventanas pequeñas */
-        table {
-            background-image: url('../assets/images.jpeg');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            text-align: center;
-            width: 100%;          /* Ocupa todo el ancho disponible si la ventana es menor de 1100px */
-            max-width: 1100px;    /* Ancho máximo en pantallas grandes */
-            height: 480px;
-            border: 4px solid #000000;
-            border-collapse: separate;
-            border-spacing: 4px;
-            margin: 0 auto;       /* Centra la tabla */
-        }
-
-        /* Caption (Título de la tabla con bordes redondeados y fondo oscuro) */
-        caption {
-            border-radius: 10px;
-            color: #ffffff;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            font-size: 24px;
-            font-weight: bold;
-            background-color: rgba(30, 30, 30, 0.85);
-            padding: 10px;
-            margin-bottom: 10px;
-        }
-
-        /* Contenido de la tabla (th, td) con bordes redondeados y más oscuros */
-        th, td {
-            text-align: center;
-            vertical-align: middle;
-            width: 10%;
-            padding: 12px 8px;
-            border: 3px solid #111111;
-            border-radius: 10px;
-            font-weight: bold;
-            color: #fffffe;
-            word-wrap: break-word; /* Permite que las palabras largas hagan salto de línea */
-        }
-
-        /* Fila de cabecera (Días de la semana) */
-        thead tr {
-            background-color: rgba(107, 107, 107, 0);
-            height: 45px;
-        }
-
-        thead th {
-            border-radius: 10px;
-            background-color: rgba(21, 149, 166, 0.85);
-            color: #ffffff;
-            border: 3px solid #111111;
-        }
-
-        /* Selector avanzado para dejar el hueco en blanco arriba a la izquierda */
-        thead > tr:first-child > th:first-child {
-            background-color: transparent;
-            border: none;
-        }
-
-        /* Primera columna de la tabla (Horas en el tbody) */
-        tbody td:nth-child(1) {
-            background-color: rgba(0, 0, 128, 0.85);
-            width: 12%;
-            color: #ffffff;
-        }
-
-        /* Ocultar el enlace del aula virtual por defecto */
-        td span {
-            visibility: hidden;
-            display: block;
-            font-size: 0.85em;
-            margin-top: 6px;
-        }
-
-        td span a {
-            color: #000000;
-            background-color: rgba(255, 255, 255, 0.95);
-            padding: 3px 8px;
-            border-radius: 4px;
-            text-decoration: none;
-        }
-
-        /* Mostrar enlace al pasar el ratón por encima de la celda */
-        td:hover span {
-            visibility: visible;
-        }
-
-        /* Clases para cada asignatura y sus efectos :hover */
-        .sostenibilidad { background-color: rgba(222, 184, 135, 0.85); width: 18%; }
-        .sostenibilidad:hover { background-color: rgba(200, 150, 100, 0.95); }
-
-        .sistemas_operativos { background-color: rgba(255, 230, 110, 0.85); width: 18%; }
-        .sistemas_operativos:hover { background-color: rgba(230, 200, 80, 0.95); }
-
-        .servicios_red { background-color: rgba(144, 238, 144, 0.85); width: 18%; }
-        .servicios_red:hover { background-color: rgba(110, 210, 110, 0.95); }
-
-        .digitalizacion { background-color: rgba(127, 219, 219, 0.85); width: 18%; }
-        .digitalizacion:hover { background-color: rgba(90, 190, 190, 0.95); }
-
-        .ipe { background-color: rgba(240, 128, 128, 0.85); }
-        .ipe:hover { background-color: rgba(210, 100, 100, 0.95); }
-
-        .aplicaciones_web { background-color: rgba(135, 206, 250, 0.85); }
-        .aplicaciones_web:hover { background-color: rgba(100, 175, 225, 0.95); }
-
-        .python { background-color: rgba(244, 143, 177, 0.85); }
-        .python:hover { background-color: rgba(215, 115, 150, 0.95); }
-
-        .ingles { background-color: rgba(216, 191, 216, 0.85); }
-        .ingles:hover { background-color: rgba(185, 160, 185, 0.95); }
-
-        .seguridad_informatica { background-color: rgba(255, 178, 102, 0.85); }
-        .seguridad_informatica:hover { background-color: rgba(230, 145, 60, 0.95); }
-
-        .recreo { background-color: rgba(185, 185, 184, 0.85); text-align: center; }
-        .recreo:hover { background-color: rgba(140, 140, 140, 0.95); color: #ffffff; }
-
-        /* Altura equilibrada para las filas */
-        .fila-h { height: 55px; }
-
-        /* =========================================================
-           BREAKPOINT: Adaptación para pantallas pequeñas (< 850px)
-           ========================================================= */
-        @media (max-width: 850px) {
-            .banner-title {
-                font-size: 34px;
-                top: 28%;
-            }
-            caption {
-                font-size: 18px;
-                padding: 8px;
-            }
-            table {
-                height: auto;
-                border-spacing: 2px;
-                border-width: 3px;
-            }
-            th, td {
-                font-size: 12px;
-                padding: 6px 4px;
-                border-width: 2px;
-                border-radius: 6px;
-            }
-            td span a {
-                font-size: 10px;
-                padding: 2px 4px;
-            }
-            .fila-h {
-                height: 45px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
-    <!-- Contenedor del banner -->
-    <div class="banner-container">
-        <img src="../assets/baner.pnj" alt="Banner" class="banner-img">
-        <h1 class="banner-title">Horario</h1>
-    </div>
+    <!-- Cabecera unificada -->
+    <header>
+        <main>
+            <span class="titulo-cabecera">Horario FPGM2</span>
+        </main>
+    </header>
 
-    <h1></h1>
+    <!-- Barra de navegación coherente con el sitio -->
+    <nav>
+        <a href="../index.html" class="nav1">HOME</a>
+    </nav>
 
-    <!-- Boton index -->
-    <a href="../index.html">
-        <button type="button" class="btn-index">INDEX</button>
-    </a>
-    <h1></h1>
-
-    <!-- Contenedor responsivo para la tabla -->
+    <!-- Contenedor responsivo para la tabla de horarios -->
     <div class="table-responsive">
         <table>
             <caption>Horario FPGM2</caption>
@@ -362,6 +167,10 @@
             </tbody>
         </table>
     </div>
+
+    <footer>
+        <p>Horario personal - 2.º SMR</p>
+    </footer>
 </body>
 
 </html>

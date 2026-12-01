@@ -72,8 +72,9 @@ nav a.activo {
 .nav1 {
     color: #12afa7;
     text-shadow: 0 0 8px rgba(18, 175, 167, 1), 0 0 20px rgba(52, 206, 198, 0.6);
-    
+
 }
+
 /* === CONTENIDO Y TARJETAS === */
 section,
 form {
@@ -98,7 +99,9 @@ section {
     max-width: 980px;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     color: var(--color-principal);
 }
 
@@ -319,7 +322,9 @@ footer p {
 
 /* === ADAPTACIÓN A MÓVILES === */
 @media (max-width: 600px) {
-    section, form {
+
+    section,
+    form {
         margin: 14px 12px;
         padding: 18px;
     }
@@ -336,7 +341,8 @@ footer p {
         font-size: 14px;
     }
 
-    th, td {
+    th,
+    td {
         padding: 8px 6px;
     }
 
