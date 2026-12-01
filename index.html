@@ -1,95 +1,76 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
 
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
     <title>INDEX</title>
+    <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="180x180" href="assets/INDEX/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/INDEX/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/INDEX/favicon-16x16.png">
     <link rel="manifest" href="assets/INDEX/site.webmanifest">
+    
+    <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
-    <!-- Contenedor del banner -->
-    <div style="position: relative;">
-        <!-- La imagen de fondo -->
-        <img src="assets/baner.pnj" alt="Banner" style="width: 100%; height: 200px; object-fit: cover;">
+    <header>
+        <main>
+            <span class="titulo-cabecera">Aplicaciones web</span>
+        </main>
+    </header>
 
-        <!-- El texto flotando encima (centrado) -->
-        <h1
-            style="position: absolute; top: 35%; width: 100%; text-align: center; color: white; font-size: 50px; margin: 0;">
-            Aplicaciones web
-        </h1>
-    </div>
-    <h1></h1>
-    <a href="Practica final/index.html">
-        <button type="button" style="
-            background-image: url(assets/baner.pnj); /* Pon aquí el nombre de tu archivo descargado */
-            background-size: cover;                /* Ajusta la imagen para que llene todo el botón */
-            background-position: center;           /* Centra la imagen */
-            border-radius: 10px;                   /* Hace los bordes redondos (puedes subir el número) */
-            color: rgb(255, 255, 255);                          /* Color del texto (cámbialo si no se lee bien) */
-            border: 2px solid #1595a6;                /* Mantiene un borde clásico para que parezca un botón normal */
-            padding: 10px 20px;                    /* Espacio interno para que el botón sea grande y se vea la foto */
-            font-weight: bold;                     /* Hace que el texto resalte sobre la imagen */
-            cursor: pointer;
-        ">
-            CV
-        </button>
-    </a>
-    
-    <a href="Tema3/horario.html">
-        <button type="button" style="
-            background-image: url(assets/baner.pnj); /* Pon aquí el nombre de tu archivo descargado */
-            background-size: cover;                /* Ajusta la imagen para que llene todo el botón */
-            background-position: center;           /* Centra la imagen */
-            border-radius: 10px;                   /* Hace los bordes redondos (puedes subir el número) */
-            color: rgb(255, 255, 255);                          /* Color del texto (cámbialo si no se lee bien) */
-            border: 2px solid #1595a6;                /* Mantiene un borde clásico para que parezca un botón normal */
-            padding: 10px 20px;                    /* Espacio interno para que el botón sea grande y se vea la foto */
-            font-weight: bold;                     /* Hace que el texto resalte sobre la imagen */
-            cursor: pointer;
-        ">
-            Horario
-        </button>
-    </a>
-    <h2>INDEX</h2>
+    <!-- Barra de navegación limpia con los enlaces -->
+    <nav>
+        <a href="Practica final/index.html">CV</a>
+        <a href="Tema3/horario.html">HORARIO</a>
+    </nav>
 
-    <h3> Tema1</h3>
-    <ul>
+    <!-- Contenido principal -->
+    <section class="section2">
+        <h2>Índice de Prácticas</h2>
 
-    </ul>
-    <h3> Tema2</h3>
-    <ul>
-        <li>
-            <a href="Tema2/2.1 textos.html">
-                <button>2.1 textos</button>
-            </a>
-        </li>
-        <li>
-            <h2></h2>
-            <a href="Tema2/2.2 favicon.html">
-                <button>2.2 favicon</button>
-            </a>
-        </li>
-        <li>
-            <h2></h2>
-            <a href="Tema2/2.3.1 enlaces y listas.html">
-                <button>2.3.1 enlaces y listas</button>
-            </a>
-        </li>
-        <li>
-            <h2></h2>
-            <a href="Tema2/2.4.1-2 formulario.html">
-                <button>2.4.1-2 formulario</button>
-            </a>
-        </li>
-        <li>
-            <h2></h2>
-            <a href="Tema2/2.5 div y span.html">
-                <button>2.5 div y span</button>
-            </a>
-        </li>
-    </ul>
+        <div class="bloque-tema">
+            <h3>Tema 1</h3>
+            <p class="texto-vacio">Aún no hay prácticas subidas en este tema.</p>
+        </div>
+
+        <div class="bloque-tema">
+            <h3>Tema 2</h3>
+            <ul>
+                <li>
+                    <a href="Tema2/2.1 textos.html">
+                        <button class="btn-practica">2.1 textos</button>
+                    </a>
+                </li>
+                <li>
+                    <a href="Tema2/2.2 favicon.html">
+                        <button class="btn-practica">2.2 favicon</button>
+                    </a>
+                </li>
+                <li>
+                    <a href="Tema2/2.3.1 enlaces y listas.html">
+                        <button class="btn-practica">2.3.1 enlaces y listas</button>
+                    </a>
+                </li>
+                <li>
+                    <a href="Tema2/2.4.1-2 formulario.html">
+                        <button class="btn-practica">2.4.1-2 formulario</button>
+                    </a>
+                </li>
+                <li>
+                    <a href="Tema2/2.5 div y span.html">
+                        <button class="btn-practica">2.5 div y span</button>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>Portafolio de Aplicaciones Web - 2.º SMR</p>
+    </footer>
 </body>
 
 </html>
